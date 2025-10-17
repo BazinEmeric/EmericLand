@@ -1,0 +1,137 @@
+.containerregisterModal {
+	height: 800px;
+	width: 800px;
+	top: 60px;
+	&:hover {
+		transform: scale(1.1);
+	}
+}
+.registerModal {
+	height: 750px;
+	width: 750px;
+	padding-top: 800px;
+	padding-right: 735px;
+}
+.modalregisterContent {
+	left: 110px;
+	height: 525px;
+	width: 520px;
+	& form {
+		height: 400px;
+		& .formstylebutton {
+			margin-top: 10px;
+		}
+	}
+}
+.modalregisterheader {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: 70px;
+}
+.titleregister {
+	text-decoration: underline;
+	font-size: 32px;
+	font-weight: 900;
+	text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+.inputError {
+	border: 2px solid red;
+	box-shadow: 0 0 5px red;
+	animation: shake 0.3s;
+	outline: none;
+	& + .formstyletext {
+		margin-top: 5px;
+	}
+}
+.cross-modal,
+.arrow-left-modal {
+	height: 30px;
+	width: 30px;
+	margin: 20px;
+	cursor: pointer;
+	&.arrow-left-modal {
+		border-radius: 10px;
+		&:hover {
+			transform: scale(1.08);
+		}
+	}
+	&.cross-modal {
+		height: 32px;
+		width: 32px;
+		border-radius: 50%;
+		&:hover {
+			background-color: rgba(rgb(0, 82, 40), 0.3);
+			transform: scale(1.08);
+		}
+	}
+}
+.errorMessage {
+	color: red;
+	font-size: 14px;
+	font-weight: 500;
+	& ul {
+		margin-top: 0;
+	}
+	& h3 {
+		margin: 5px;
+	}
+	& li {
+		margin-left: 50px;
+	}
+	& ::marker {
+		content: "😒 ";
+	}
+}
+.messagedefault {
+	position: relative;
+	top: -10px;
+	color: grey;
+	font-size: 12px;
+	font-weight: 400;
+}
+.modalStep {
+	text-align: end;
+	margin-right: 20px;
+	font-size: 15px;
+	font-weight: 400;
+	color: grey;
+}
+.titleMessageErrorModal {
+	position: relative;
+	text-decoration: underline;
+	text-align: center;
+	font-size: 16px;
+	font-weight: 700;
+	margin-bottom: 0px;
+}
+.errorMessageEmailUsername {
+	margin: 0;
+	top: -5px;
+	color: red;
+	& + .formstyletext {
+		margin-top: 4px;
+	}
+}
+.containerInput {
+	position: relative;
+	height: 33px;
+	> * {
+		position: relative;
+		top: -10px;
+	}
+	& input {
+		left: -15px;
+	}
+}
+.eyeicon {
+	left: 280px;
+	width: 28px;
+	height: 28px;
+	top: -2px;
+	cursor: pointer;
+	z-index: 5;
+}
+.cache {
+	display: none;
+}

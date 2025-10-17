@@ -1,9 +1,13 @@
+$fontconnect: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS";
+
 .root {
+	position: relative;
 	padding: 0;
 	margin: 0;
 }
 body {
-	padding: 0;
+	position: relative;
+	background-color: white;
 	margin: 0;
 }
 .container_Full {

@@ -1,0 +1,147 @@
+@import "config.scss";
+
+.modalOverlay {
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 100%;
+	width: 100%;
+	background-color: rgba(grey, 0.7);
+	z-index: 3;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	pointer-events: none;
+}
+
+.containerModal {
+	position: fixed;
+	pointer-events: auto;
+	height: 500px;
+	width: 500px;
+	top: 180px;
+	transition: transform 0.6s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+	&:hover {
+		transform: scale(1.2);
+	}
+}
+.testModal {
+	position: fixed;
+	pointer-events: auto;
+	box-sizing: border-box;
+	height: 500px;
+	width: 500px;
+	background-color: rgba(black, 0.5);
+	border-radius: 50%;
+	border: 3px solid #f1f1f1;
+	z-index: 4;
+	padding-top: 530px;
+	padding-right: 490px;
+	animation: 0.7s infinite alternate magicBox, 3s linear infinite spinning;
+	transition: transform 0.6s cubic-bezier(0.455, 0.03, 0.515, 0.955);
+	&:hover {
+		transform: scale(1.1);
+	}
+}
+
+@keyframes magicBox {
+	from {
+		box-shadow: 0 0 0 #ff00ff, 0 0 0 #00ffff, 0 0 0 #00ff00, 0 0 0 #ff8000,
+			0 0 0 #ff0080, 0 0 0 #ffff00;
+	}
+	to {
+		box-shadow: -8px 0 0 #ff00ff, 0 -8px 0 #00ffff, 8px 0 0 #00ff00,
+			0px 8px 0 #ff8000, 8px 8px 0 #ff0080, -8px -8px 0 #ffff00;
+	}
+}
+
+@keyframes spinning {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
+.modalContent {
+	color: rgb(0, 151, 55);
+	font-family: $fontconnect;
+	position: relative;
+	pointer-events: auto;
+	top: 18%;
+	left: 15%;
+	height: 350px;
+	width: 350px;
+	background-color: rgb(197, 255, 210);
+	border-radius: 40px;
+	z-index: 5;
+}
+.titleconnect {
+	padding: 25px 120px;
+	margin: 0;
+	text-decoration: underline;
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-start;
+	height: 200px;
+}
+
+.formstyletext {
+	margin-bottom: 3px;
+	margin-top: 10px;
+}
+.register {
+	cursor: pointer;
+	text-decoration: underline;
+}
+input {
+	margin-top: 1px;
+	margin-bottom: 10px;
+	width: 300px;
+	height: 20px;
+	font-size: 16px;
+}
+.formstyleregister {
+	margin-left: 25px;
+}
+.formstylebutton {
+	cursor: pointer;
+	font-weight: 900;
+	color: rgb(255, 255, 255);
+	font-style: oblique;
+	font-size: 15px;
+	padding-top: 0px;
+	text-shadow: 1px 1px 3px black, -1px -1px 3px black;
+	margin-top: 20px;
+	width: 230px;
+	height: 30px;
+	border: #004a31 double 3px;
+	border-radius: 20px;
+	box-shadow: 1px 1px 3px black;
+	background: linear-gradient(
+		30deg,
+		rgb(0, 168, 62),
+		rgb(0, 255, 100),
+		rgb(0, 168, 62)
+	);
+	background-size: 200% 200%;
+	background-position: 0% 100%;
+	animation: 2s infinite alternate-reverse backcolorchange, transform 0.3s;
+	&:hover {
+		box-shadow: 10px 10px 5px rgb(0, 82, 49);
+		transform: scale(1.1);
+	}
+}
+
+@keyframes backcolorchange {
+	0% {
+		background-position: 0% 100%;
+	}
+	100% {
+		background-position: 100% 0%;
+	}
+}
